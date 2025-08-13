@@ -1,0 +1,26 @@
+<Window
+    x:Class="SvgLive.Views.MainWindow"
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:avaloniaEdit="https://github.com/avaloniaui/avaloniaedit"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:vm="using:SvgLive.ViewModels"
+    Title="SvgLive - SVG Editor"
+    d:DesignHeight="450"
+    d:DesignWidth="800"
+    x:DataType="vm:MainWindowViewModel"
+    Icon="/Assets/avalonia-logo.ico"
+    mc:Ignorable="d">
+
+    <Grid Margin="10" ColumnDefinitions="*,*" ColumnSpacing="5">
+
+        <Border Grid.Column="0" Background="White" BorderBrush="Gray" BorderThickness="1" CornerRadius="10">
+            <avaloniaEdit:TextEditor Name="Editor" Margin="5" FontFamily="Cascadia Code,Consolas,Menlo,Monospace" ShowLineNumbers="True" WordWrap="True" />
+        </Border>
+
+        <Border Grid.Column="1" Background="White" BorderBrush="Gray" BorderThickness="1" CornerRadius="10">
+            <Svg Name="SvgPreview" Margin="5" HorizontalAlignment="Center" VerticalAlignment="Center" Stretch="Uniform" />
+        </Border>
+    </Grid>
+</Window>
