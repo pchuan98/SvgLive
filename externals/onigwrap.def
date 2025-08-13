@@ -1,0 +1,9 @@
+EXPORTS
+onigwrap_create
+onigwrap_region_new
+onigwrap_region_free
+onigwrap_free
+onigwrap_search
+onigwrap_num_regs
+onigwrap_pos
+onigwrap_len

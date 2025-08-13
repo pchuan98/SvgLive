@@ -27,9 +27,11 @@
     <!-- Specify library to link against -->
     <NativeLibrary Include="D:\.resx\libs\libHarfBuzzSharp.lib" Condition="$(RuntimeIdentifier.StartsWith('win'))" />
     <NativeLibrary Include="D:\.resx\libs\libSkiaSharp.lib" Condition="$(RuntimeIdentifier.StartsWith('win'))" />
- 
+    <NativeLibrary Include="D:\.resx\libs\libonigwrap.lib" Condition="$(RuntimeIdentifier.StartsWith('win'))" />
+    
 		<DirectPInvoke Include="libHarfBuzzSharp" />
 		<DirectPInvoke Include="libSkiaSharp" />
+		<DirectPInvoke Include="libonigwrap" /> 
   </ItemGroup>
 
 	<ItemGroup>
