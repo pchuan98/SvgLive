@@ -1,0 +1,6 @@
+[submodule "externals/Onigwrap"]
+	path = externals/Onigwrap
+	url = https://github.com/aikawayataro/Onigwrap.git
+[submodule "externals/oniguruma"]
+	path = externals/oniguruma
+	url = https://github.com/kkos/oniguruma.git
